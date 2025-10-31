@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "v.2.1.12 | 04/08/2015 17:05"
+git branch -M main
+git remote add origin https://github.com/luisamos/paccperu.git
+git push -u origin main
